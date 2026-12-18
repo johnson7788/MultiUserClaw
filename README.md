@@ -123,6 +123,7 @@ main 分支已全面切换为 Hermes Agent，相比之前的 OpenClaw，Hermes �
 | DeepSeek | deepseek-chat, deepseek-reasoner |
 | AiHubMix | aihubmix/模型名 |
 | Evolink | evolink/gpt-5.2, evolink/deepseek-chat |
+| AI/ML API | aimlapi/openai/gpt-5.4-mini, aimlapi/anthropic/claude-sonnet-4.6 |
 | OpenRouter | openrouter/任意模型（兜底） |
 
 ### 📊 仪表盘
@@ -340,6 +341,9 @@ AIHUBMIX_API_KEY=sk-xxxxxxxxxxxx
 # Evolink（OpenAI 兼容聚合代理，支持 GPT-5 / DeepSeek / Gemini 等）
 EVOLINK_API_KEY=sk-xxxxxxxxxxxx
 
+# AI/ML API（OpenAI 兼容聚合代理，支持 GPT / Claude / DeepSeek / Gemini 等）
+AIMLAPI_API_KEY=xxxxxxxxxxxx
+
 # ========== 可选配置 ==========
 
 # 默认模型（新用户容器使用此模型）
@@ -366,6 +370,7 @@ JWT_SECRET=your-secure-random-string
 | MiniMax | `minimax/MiniMax-M2.7`, `minimax/MiniMax-M2.7-highspeed` | `MINIMAX_API_KEY` |
 | AiHubMix | `aihubmix/模型名` | `AIHUBMIX_API_KEY` |
 | Evolink | `evolink/gpt-5.2`, `evolink/deepseek-chat` | `EVOLINK_API_KEY` |
+| AI/ML API | `aimlapi/openai/gpt-5.4-mini`, `aimlapi/anthropic/claude-sonnet-4.6` | `AIMLAPI_API_KEY` |
 | OpenRouter | `openrouter/任意模型`（兜底） | `OPENROUTER_API_KEY` |
 
 Gateway 根据模型名自动匹配提供商并注入对应的 API Key，用户容器内不存储任何密钥。

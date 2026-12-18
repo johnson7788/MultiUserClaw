@@ -111,6 +111,13 @@ _PROVIDERS: list[dict] = [
         "keywords": ["evolink"],
     },
     {
+        "prefix": "aimlapi",
+        "key_attr": "aimlapi_api_key",
+        "litellm_fmt": "openai/{model}",
+        "api_base": "https://api.aimlapi.com/v1",
+        "keywords": ["aimlapi"],
+    },
+    {
         "prefix": "vllm",
         "key_attr": "hosted_vllm_api_key",
         "litellm_fmt": "hosted_vllm/{model}",
@@ -239,7 +246,7 @@ def _resolve_configured_provider(provider: ModelProviderConfig, model_id: str) -
     elif provider_type == "openrouter":
         litellm_model = f"openrouter/{model_id}"
         api_base = None
-    elif provider_type in {"kimi", "moonshot", "zhipu", "doubao", "dashscope", "aihubmix", "evolink", "custom"}:
+    elif provider_type in {"kimi", "moonshot", "zhipu", "doubao", "dashscope", "aihubmix", "evolink", "aimlapi", "custom"}:
         litellm_model = f"openai/{model_id}"
     elif provider_type == "vllm":
         litellm_model = f"hosted_vllm/{model_id}"

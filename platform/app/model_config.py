@@ -97,6 +97,18 @@ PROVIDER_PRESETS: dict[str, ProviderPreset] = {
         models=(("gpt-5.2", "GPT-5.2"), ("deepseek-chat", "DeepSeek V4"), ("deepseek-reasoner", "DeepSeek Reasoner")),
         key_attr="evolink_api_key",
     ),
+    "aimlapi": ProviderPreset(
+        id="aimlapi",
+        name="AI/ML API",
+        provider_type="aimlapi",
+        api_base="https://api.aimlapi.com/v1",
+        models=(
+            ("openai/gpt-5.4-mini", "GPT-5.4 Mini"),
+            ("anthropic/claude-sonnet-4.6", "Claude Sonnet 4.6"),
+            ("deepseek/deepseek-v4-flash", "DeepSeek V4 Flash"),
+        ),
+        key_attr="aimlapi_api_key",
+    ),
 }
 
 
